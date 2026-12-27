@@ -166,6 +166,7 @@ function pointForCountry(rawCode, random = Math.random) {
 
 module.exports = {
   COUNTRY_ANCHORS,
+  UNKNOWN_ANCHORS,
   UNKNOWN_SPREAD_DEG,
   normalizeCountryCode,
   pointForCountry,

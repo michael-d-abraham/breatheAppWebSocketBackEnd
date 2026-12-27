@@ -55,6 +55,7 @@ unchanged. Protocol, limits and privacy model: [`server/GLOBAL_PRESENCE.md`](ser
 ## Other commands
 
 - `npm test` — server tests (`node:test`, no extra dependencies)  
+- `npm run smoke` — checks the live server; run it after every deploy (add a `ws://…` URL to check another)  
 - `npm run build` — production build  
 - `npm run preview` — preview the built app  
 
