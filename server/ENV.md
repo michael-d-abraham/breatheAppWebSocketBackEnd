@@ -20,7 +20,7 @@
 These are **not** read by `server/index.js`; they belong in the **mobile / web app** build (e.g. `VITE_WS_URL`, `EXPO_PUBLIC_*`):
 
 - **Local:** `ws://localhost:8085` (or your chosen `PORT` when testing).
-- **Production:** `wss://api.hellobreathbro.app` (TLS required in the browser and for typical mobile TLS stacks).
+- **Production:** `wss://api.breathbro.app` (TLS required in the browser and for typical mobile TLS stacks).
 
 ## Summary
 
